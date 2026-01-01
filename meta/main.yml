@@ -1,0 +1,23 @@
+---
+galaxy_info:
+  role_name: minio
+  author: Tsengel-de
+  description: minio installation and configuration role
+
+  license: license (MIT)
+
+  min_ansible_version: "2.11"
+
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - jammy
+        - noble
+
+  galaxy_tags:
+    - system
+    - s3
+    - minio
+
+dependencies: []
